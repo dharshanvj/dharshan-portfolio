@@ -1,0 +1,15 @@
+/* Intentionally minimal — all design tokens and styles are in App.css and App.jsx GLOBAL_CSS */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
